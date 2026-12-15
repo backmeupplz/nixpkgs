@@ -3267,6 +3267,11 @@
     githubId = 333807;
     name = "Pascal Bach";
   };
+  backmeupplz = {
+    name = "Nikita Kolmogorov";
+    github = "backmeupplz";
+    githubId = 3192028;
+  };
   backspace-phill = {
     name = "backspace-phill";
     email = "mail@backspace-phill.de";
